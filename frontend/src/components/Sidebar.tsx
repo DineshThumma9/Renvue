@@ -73,7 +73,11 @@ export function Sidebar({
           collapsed ? 'justify-center px-2' : 'justify-between px-4'
         }`}
       >
-        <div className="flex items-center gap-2.5">
+        <a
+          href="#/"
+          className="flex items-center gap-2.5 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/25"
+          title="Back to landing page"
+        >
           <svg
             className="w-4 h-4 text-primary shrink-0"
             viewBox="0 0 24 24"
@@ -82,13 +86,14 @@ export function Sidebar({
             strokeWidth="1.75"
             strokeLinecap="round"
             strokeLinejoin="round"
+            aria-hidden="true"
           >
             <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
           </svg>
           {!collapsed && (
             <span className="font-medium text-sm text-primary tracking-tight">Renvue</span>
           )}
-        </div>
+        </a>
 
         <button
           onClick={onToggle}

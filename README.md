@@ -204,7 +204,7 @@ uv run taskiq worker -d src background.worker:broker
 uv run taskiq scheduler -d src background.worker:scheduler
 ```
 
-### 4. Start the dashboard
+### 4. Start the frontend
 
 ```bash
 cd frontend
@@ -212,7 +212,7 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:5173`. The dashboard defaults to `http://localhost:8000/api`; if the API runs elsewhere, set `VITE_API_URL` (for example `http://localhost:8001/api`) before starting Vite.
+Open `http://localhost:5173` for the landing page, then choose **Open Recovery Ops** or go to `http://localhost:5173/#/dashboard` for the operations dashboard. The dashboard defaults to `http://localhost:8000/api`; if the API runs elsewhere, set `VITE_API_URL` (for example `http://localhost:8001/api`) before starting Vite.
 
 If you have a local `frontend/.env.local`, it overrides that default. Make sure its `VITE_API_URL` uses the same port as the backend, or delete the file to use the default. Restart Vite after changing it.
 
